@@ -69,7 +69,7 @@ export default function Settings({ isOpen, onClose, setting, onSave }: SettingsP
         <div className={classes.header}><Text variant={"header-1"}>Настройки</Text></div>
         <div className={classes.input}>
           <TextInput
-            placeholder="https://owa.lemanapro.ru/"
+            placeholder="https://owa.company.ru/"
             size={"l"}
             label={"Сервер:"}
             value={form.server}
